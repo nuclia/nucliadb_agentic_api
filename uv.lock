@@ -2360,7 +2360,7 @@ wheels = [
 
 [[package]]
 name = "nuclia"
-version = "4.15.1"
+version = "4.15.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiofiles" },
@@ -2381,9 +2381,9 @@ dependencies = [
     { name = "tqdm" },
     { name = "websockets" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/11/a3/4a436c4fdc49e4d98bc4c16e8a88c30bc0002e822ca3fbfd316b9cee37c7/nuclia-4.15.1.tar.gz", hash = "sha256:896dad6eb3b29bbb447ca281a232e080162bebbf81997b7b407f40dc96cdae87", size = 372084, upload-time = "2026-11-23T13:08:31.22Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/98/cd/daead25cc23d58a5b0c625011762af567f4a175aed85ef46871cf6f979d2/nuclia-4.15.3.tar.gz", hash = "sha256:a10274523aa09261b289f70ef0e4454569e143a2861af65f76eae7a1f699fe16", size = 372302, upload-time = "2026-12-09T10:53:33.054Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0b/52/15902dd2e68e7b2c19545717760f1d5933cefaf1258964566e3a28683859/nuclia-4.15.1-py3-none-any.whl", hash = "sha256:03dba862deb6af7e30564034bcdf7d9d6cf41825dbd72cb4de123c8b8f90ae11", size = 163432, upload-time = "2026-11-23T13:08:29.563Z" },
+    { url = "https://files.pythonhosted.org/packages/f2/31/64ef6d0b726c7cc93bc23d4799f0905667b7c9e39257583250f28c1cf80b/nuclia-4.15.3-py3-none-any.whl", hash = "sha256:953235027eba362c4bba3cb48b3728d569e00d2ce70337b3d86c08326ade2a33", size = 163578, upload-time = "2026-12-09T10:53:31.304Z" },
 ]
 
 [[package]]
@@ -2543,7 +2543,7 @@ server = [
     { name = "mmh3" },
     { name = "mrflagly", specifier = ">=0.2.11" },
     { name = "nats-py" },
-    { name = "nuclia", specifier = ">=4.15.1" },
+    { name = "nuclia", specifier = ">=4.15.3" },
     { name = "nuclia-models", specifier = ">=0.59.0" },
     { name = "nucliadb-protos", specifier = ">=7.2.0.post7472" },
     { name = "nucliadb-sdk", specifier = ">=6.14.0.post6532" },

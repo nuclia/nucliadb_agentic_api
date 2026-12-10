@@ -725,6 +725,7 @@ async def ask(
         json_schema=ask_request.answer_json_schema,
         rerank_context=False,
         reasoning=ask_request.reasoning,
+        multilingual_no_context=True,
     )
     nuclia_learning_id = None
     nuclia_learning_model = None
